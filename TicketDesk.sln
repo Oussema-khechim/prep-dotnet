@@ -1,0 +1,36 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{BF2B2EA6-0179-4C9B-8EE7-34D105635884}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketDesk.Api", "src\TicketDesk.Api\TicketDesk.Api.csproj", "{FD07D71A-B988-4554-BD16-AE46B915B5AB}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "tests", "tests", "{F11DAE57-764F-4D09-9BE0-70E049B405CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TicketDesk.Tests", "tests\TicketDesk.Tests\TicketDesk.Tests.csproj", "{EF7587CE-C24A-4B9E-B3A4-C82044951833}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FD07D71A-B988-4554-BD16-AE46B915B5AB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FD07D71A-B988-4554-BD16-AE46B915B5AB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FD07D71A-B988-4554-BD16-AE46B915B5AB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FD07D71A-B988-4554-BD16-AE46B915B5AB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{EF7587CE-C24A-4B9E-B3A4-C82044951833}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EF7587CE-C24A-4B9E-B3A4-C82044951833}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EF7587CE-C24A-4B9E-B3A4-C82044951833}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EF7587CE-C24A-4B9E-B3A4-C82044951833}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{FD07D71A-B988-4554-BD16-AE46B915B5AB} = {BF2B2EA6-0179-4C9B-8EE7-34D105635884}
+		{EF7587CE-C24A-4B9E-B3A4-C82044951833} = {F11DAE57-764F-4D09-9BE0-70E049B405CD}
+	EndGlobalSection
+EndGlobal
